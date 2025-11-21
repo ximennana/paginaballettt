@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ballet - Información</title>
+    <link rel="stylesheet" href="ballet-style.css">
+
+    <!-- Animaciones -->
+    <style>
+        .fade-in{
+            opacity:0;
+            animation:fadeIn 1.3s ease forwards;
+        }
+        .fade-in-up{
+            opacity:0;
+            transform:translateY(20px);
+            animation:fadeUp 1.2s ease forwards;
+        }
+        .zoom-hover:hover{
+            transform:scale(1.05);
+            transition:0.4s ease;
+        }
+        @keyframes fadeIn{to{opacity:1}}
+        @keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+    </style>
+</head>
+<body>
+    <header class="fade-in">
+        <div class="container">
+            <h1>El Arte del Ballet</h1>
+            <p class="lead">Historia, técnica y fotografías representativas</p>
+        </div>
+    </header>
+
+    <div class="container grid fade-in-up">
+
+        <!-- PRINCIPAL -->
+        <section class="card main">
+            <h2>Historia del Ballet</h2>
+            <p>El ballet nació en las cortes italianas del Renacimiento y evolucionó en Francia y Rusia hasta convertirse en una de las artes escénicas más estilizadas del mundo. Su técnica, disciplina y expresión han influido profundamente en todas las formas de danza moderna.</p>
+
+            <h2>Galería</h2>
+            <div class="gallery">
+                <img src="images/ballet1.jpg" alt="Bailarina" class="zoom-hover">
+                <img src="images/ballet2.jpg" alt="Puntas" class="zoom-hover">
+                <img src="images/ballet3.jpg" alt="Compañía de ballet" class="zoom-hover">
+                <img src="images/ballet4.jpg" alt="Escenario" class="zoom-hover">
+            </div>
+        </section>
+
+        <!-- SIDEBAR -->
+        <aside class="card sidebar fade-in-up">
+            <h2>Técnicas Principales</h2>
+            <div class="technique">
+                <div class="point"><strong>Puntas:</strong> danza sobre la punta de los pies.</div>
+                <div class="point"><strong>Adagio:</strong> movimientos lentos y fluidos.</div>
+                <div class="point"><strong>Allegro:</strong> saltos rápidos y precisos.</div>
+                <div class="point"><strong>Pirouette:</strong> giros sobre un solo pie.</div>
+            </div>
+
+            <h2>Características</h2>
+            <ul>
+                <li>Elegancia y líneas estilizadas</li>
+                <li>Disciplina corporal intensa</li>
+                <li>Música clásica</li>
+                <li>Expresión emocional</li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer class="fade-in">
+        <p>© 2025 Arte del Ballet. Proyecto educativo.</p>
+    </footer>
+</body>
+</html>
+

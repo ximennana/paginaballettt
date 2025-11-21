@@ -1,0 +1,41 @@
+/* Archivo: ballet-style.css */
+
+:root{--accent:#efdff6;--bg:#f8f7fb;--card:#ffffff;--muted:#666}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,"Noto Sans",sans-serif;margin:0;background:var(--bg);color:#111}
+header{background:linear-gradient(90deg,#937a89 0%,#f6eefc 100%);padding:28px 20px;border-bottom:1px solid #eee}
+.container{max-width:1000px;margin:0 auto;padding:20px}
+h1{margin:0 0 8px;font-size:28px}
+p.lead{margin:0;color:var(--muted)}
+
+/* GRID PRINCIPAL */
+.grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:22px}
+@media(min-width:880px){.grid{grid-template-columns:2fr 1fr}}
+
+/* TARJETAS */
+.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(18,16,38,0.04)}
+.card h2{margin-top:0}
+
+/* GALERÍA */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:600px){.gallery{grid-template-columns:repeat(4,1fr)}}
+.gallery img{width:100%;height:160px;object-fit:cover;border-radius:8px;cursor:pointer;display:block}
+
+.sidebar ul{padding-left:18px;margin:0}
+.technique .point{margin-bottom:12px}
+
+/* PIE */
+footer{padding:18px 0;text-align:center;color:var(--muted);font-size:14px}
+
+/* MODAL */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:80}
+.modal.open{display:flex}
+.modal .inner{max-width:900px;width:92%;background:#111;border-radius:10px;padding:14px;position:relative}
+.modal img{width:100%;height:auto;border-radius:6px;display:block}
+.modal .close{position:absolute;right:18px;top:18px;background:#fff;border-radius:999px;border:none;padding:8px;cursor:pointer}
+
+/* ETIQUETAS Y DETALLES */
+.attribution{font-size:12px;color:#9a8ea6;margin-top:8px}
+.muted{color:var(--muted)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#f3ecff;color:#4b2366;padding:6px 8px;border-radius:999px;font-size:13px}
